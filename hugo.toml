@@ -1,10 +1,8 @@
-publishDir = "docs"
-baseURL = "baseURL = "https://ghosty9841.github.io/Ghostyblogs/"
+baseURL = "/Ghostyblogs/"
 languageCode = "en-us"
 title = "Ghosty's Site"
 theme = "PaperMod"
-relativeURLs = true
-canonifyURLs = true
+publishDir = "docs"
 enableRobotsTXT = true
 
 

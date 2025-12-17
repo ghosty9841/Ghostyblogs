@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Posts on Ghosty&#39;s Site</title>
-    <link>https://ghosty9841.github.io/Ghostyblogs/</link>
+    <link>/Ghostyblogs/</link>
     <description>Recent content in Posts on Ghosty&#39;s Site</description>
     <generator>Hugo -- 0.147.8</generator>
     <language>en-us</language>
     <lastBuildDate>Wed, 17 Dec 2025 00:00:00 +0000</lastBuildDate>
-    <atom:link href="https://ghosty9841.github.io/Ghostyblogs/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="/Ghostyblogs/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>True Self</title>
-      <link>https://ghosty9841.github.io/Ghostyblogs/posts/trueself/</link>
+      <link>/Ghostyblogs/posts/trueself/</link>
       <pubDate>Wed, 17 Dec 2025 00:00:00 +0000</pubDate>
-      <guid>https://ghosty9841.github.io/Ghostyblogs/posts/trueself/</guid>
+      <guid>/Ghostyblogs/posts/trueself/</guid>
       <description>&lt;p&gt;As much as I hate Neon Genesis Evangelion, I believe it makes a good point on understanding one’s true self. I don’t enjoy the show; it was slow, repetitive, and had no sense of direction in the story, just like my life. Maybe it was intentional, I really don’t know. But beneath all the chaos, it asks a very important question: “Who am I?”&lt;/p&gt;
 &lt;p&gt;We can approach this question in two ways. The first one is internal—how do I think about myself? The version of myself that I narrate in my head, my intentions, my values, my likings, things I believe. The version of me in an ideal world of my making.&lt;/p&gt;</description>
     </item>
