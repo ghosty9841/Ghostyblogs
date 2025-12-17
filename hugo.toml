@@ -1,4 +1,5 @@
-baseURL = "https://example.com/"
+publishDir = "docs"
+baseURL = "baseURL = "https://ghosty9841.github.io/Ghostyblogs/"
 languageCode = "en-us"
 title = "Ghosty's Site"
 theme = "PaperMod"
