@@ -1,0 +1,46 @@
+baseURL = "https://example.com/"
+languageCode = "en-us"
+title = "Ghosty's Site"
+theme = "PaperMod"
+
+enableRobotsTXT = true
+
+
+[minify]
+  disableXML = true
+  minifyOutput = true
+
+
+[pagination]
+  pagerSize = 5
+
+
+[params]
+  env = "production"
+
+  title = "Ghosty's Site"
+  description = "blog page"
+  author = "Unghost"
+
+  defaultTheme = "dark"
+  disableThemeToggle = false
+
+  disableSpecial1stPost = true   # IMPORTANT: makes all posts uniform cards
+
+  ShowReadingTime = false
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+
+  ShowRssButtonInSectionTermList = false
+  disableScrollToTop = false
+
+  comments = false
+  hidemeta = false
+  hideSummary = false
+
+  showtoc = false
+  tocopen = false
+
+
